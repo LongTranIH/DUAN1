@@ -1,0 +1,35 @@
+<div class="card-body mt-2 mb-4">
+            <!-- Timeline trạng thái -->
+            <div class="track" style="margin-bottom: 30px;">
+                <div class="step active">
+                    <span class="icon"> <i class="fa fa-check text-dark"></i> </span>
+                    <span class="text">Chờ xác nhận</span>
+                    <?php if($status_times[1]): ?>
+                    <small class="d-block text-muted"><?=$status_times[1]?></small>
+                    <?php endif; ?>
+                </div>
+                <div class="step <?php if($status == 2 || $status == 3 || $status == 4) echo 'active'?>">
+                    <span class="icon"> <i class="fa fa-user text-dark"></i> </span>
+                    <span class="text">Đã xác nhận</span>
+                    <?php if($status_times[2]): ?>
+                    <small class="d-block text-muted"><?=$status_times[2]?></small>
+                    <?php endif; ?>
+                </div>
+                <div class="step <?php if($status == 3 || $status == 4) echo 'active'?>">
+                    <span class="icon"> <i class="fa fa-truck text-dark"></i> </span>
+                    <span class="text">Trên đường giao</span>
+                    <?php if($status_times[3]): ?>
+                    <small class="d-block text-muted"><?=$status_times[3]?></small>
+                    <?php endif; ?>
+                </div>
+                <div class="step <?php if($status == 4) echo 'active'?>">
+                    <span class="icon"> <i class="fa fa-check text-dark"></i> </span>
+                    <span class="text">Giao thành công</span>
+                    <?php if($status_times[4]): ?>
+                    <small class="d-block text-muted"><?=$status_times[4]?></small>
+                    <?php endif; ?>
+                </div>
+            </div>
+
+
+        </div>
